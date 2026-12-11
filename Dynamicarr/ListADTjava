@@ -1,0 +1,8 @@
+interface ListADT{
+    int size();
+    boolean isEmpty();
+    int get(int i);
+    int set(int i , int e);
+    void add(int i , int e);
+    int remove(int i);
+}
